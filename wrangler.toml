@@ -1,0 +1,21 @@
+name = "haru-portfolio-staging"
+main = "build/index.js"
+compatibility_date = "2026-11-29"
+
+[build]
+command = "cargo install -q \"worker-build@^0.9\" && worker-build --release"
+
+[vars]
+RESOURCE_ISSUER = "https://haru-portfolio-staging.rahulbalaji78.workers.dev"
+TURNSTILE_SITE_KEY = "0x4AAAAAAGtPQVPVnR5Yu6gf"
+TRUSTED_AGENT_ISSUER = "https://haru-02-aauth-agent.pages.dev"
+
+[[d1_databases]]
+binding = "REGISTRY"
+database_name = "portfolio-registry"
+database_id = "ea54b9ff-1724-4295-8e23-2fd32ccce307"
+
+[assets]
+directory = "../../portfolio/dist"
+binding = "ASSETS"
+run_worker_first = true

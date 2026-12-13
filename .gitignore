@@ -1,0 +1,33 @@
+# Build output and dependencies
+/target/
+/build/
+node_modules/
+__pycache__/
+
+# Local Wrangler state, including the development D1 database
+.wrangler/
+
+# Local configuration and credentials
+.env*
+!/.env.example
+.dev.vars*
+!/.dev.vars.example
+.aauth/
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.private.jwk
+*.private.json
+
+# Local recordings, logs and database snapshots
+*.cast
+*.log
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+
+# Empty local export. The Worker embeds the public JWKS under src/.
+/demo-provider-jwks.json

@@ -1,0 +1,7 @@
+{
+  "name": "portfolio-gateway",
+  "private": true,
+  "dependencies": {
+    "@hellocoop/httpsig": "2.8.0"
+  }
+}
